@@ -1,0 +1,2 @@
+# OhMyZsh
+Code. Compile. Clone
